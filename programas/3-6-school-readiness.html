@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>3–6: School readiness — NeuroABC — Centro Integral Infantil</title>
+  <meta name="description" content="">
+  <link rel="canonical" href="{{CANONICAL_URL}}">
+  <link rel="preload" href="/assets/css/styles.css" as="style">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXX');
+    // Simple helpers suggested in brief
+    window.trackLeadClick = function(location, page) {
+      gtag('event', 'lead_click', {location: location, page: page});
+    };
+  </script>
+  
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a class="logo" href="/">NeuroABC — Centro Integral Infantil</a>
+    <nav class="nav">
+      <a href="/servicios/terapia-aba.html">Servicios</a>
+      <a href="/programas/0-3-estimulacion-y-lenguaje.html">Programas</a>
+      <a href="/sedes/polanco.html">Sedes</a>
+      <a href="/admisiones/">Admisiones</a>
+      <a href="/recursos/blog/">Recursos</a>
+      <a class="btn cta" href="/solicitar-servicio/" onclick="trackLeadClick('header', location.pathname)">Solicitar servicio</a>
+    </nav>
+  </div>
+</header>
+
+<section class='section container'>
+<h1>3–6: School readiness</h1>
+
+<p>Objetivos por etapa, servicios combinados y expectativas.</p>
+<ul>
+  <li>Evaluación inicial → Plan personalizado → Seguimiento con datos.</li>
+  <li>Materiales y apoyos sugeridos.</li>
+</ul>
+<p><a class="btn cta" href="/solicitar-servicio/" onclick="trackLeadClick('body', location.pathname)">Solicitar servicio</a></p>
+
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div>
+      <strong>Contacto</strong><br>
+      <span>Email:</span> info@neuroabc.example<br>
+      <span>Tel:</span> +52 55 0000 0000 / +1 (702) 000-0000
+    </div>
+    <div>
+      <a class="btn cta" href="/solicitar-servicio/" onclick="trackLeadClick('footer', location.pathname)">Solicitar servicio</a>
+      <p class="disclaimer">Los planes y la inversión son 100% personalizados. Se definen tras una evaluación inicial para garantizar pertinencia clínica y resultados medibles.</p>
+      <p><a href="/contacto/">Aviso de privacidad</a></p>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Solicitar servicio — NeuroABC — Centro Integral Infantil</title>
+  <meta name="description" content="">
+  <link rel="canonical" href="{{CANONICAL_URL}}">
+  <link rel="preload" href="/assets/css/styles.css" as="style">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXX');
+    // Simple helpers suggested in brief
+    window.trackLeadClick = function(location, page) {
+      gtag('event', 'lead_click', {location: location, page: page});
+    };
+  </script>
+  
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a class="logo" href="/">NeuroABC — Centro Integral Infantil</a>
+    <nav class="nav">
+      <a href="/servicios/terapia-aba.html">Servicios</a>
+      <a href="/programas/0-3-estimulacion-y-lenguaje.html">Programas</a>
+      <a href="/sedes/polanco.html">Sedes</a>
+      <a href="/admisiones/">Admisiones</a>
+      <a href="/recursos/blog/">Recursos</a>
+      <a class="btn cta" href="/solicitar-servicio/" onclick="trackLeadClick('header', location.pathname)">Solicitar servicio</a>
+    </nav>
+  </div>
+</header>
+
+<section class='section container'>
+<h1>Solicitar servicio</h1>
+
+<form id="lead-form" method="post" action="/gracias/">
+  <label>Nombre del tutor<input name="tutor" required></label>
+  <label>Email<input type="email" name="email"></label>
+  <label>Teléfono<input type="tel" name="telefono"></label>
+  <small>Proporcione al menos email o teléfono.</small>
+  <label>Edad del menor<select name="edad"><option>0-3</option><option>3-6</option><option>6-12</option><option>Adolescente</option></select></label>
+  <label>Sede o modalidad preferida
+    <select name="sede">
+      <option>Polanco</option><option>Santa Fe</option><option>Coyoacán</option>
+      <option>Ixtapaluca</option><option>Ecatepec</option><option>Online</option>
+    </select>
+  </label>
+  <fieldset>
+    <legend>Áreas de interés</legend>
+    <label><input type="checkbox" name="areas" value="ABA"> ABA</label>
+    <label><input type="checkbox" name="areas" value="Lenguaje"> Lenguaje</label>
+    <label><input type="checkbox" name="areas" value="Ocupacional"> Ocupacional</label>
+    <label><input type="checkbox" name="areas" value="Psicopedagogía"> Psicopedagogía</label>
+    <label><input type="checkbox" name="areas" value="Estimulación"> Estimulación</label>
+    <label><input type="checkbox" name="areas" value="Habilidades Sociales"> Habilidades Sociales</label>
+    <label><input type="checkbox" name="areas" value="Acompañamiento Escolar"> Acompañamiento Escolar</label>
+    <label><input type="checkbox" name="areas" value="Alimentación Selectiva"> Alimentación Selectiva</label>
+  </fieldset>
+  <label>Disponibilidad (día/horario preferido)
+    <input name="disponibilidad" placeholder="Ej. Lunes y miércoles, 4–6 pm">
+  </label>
+  <p><a href="#" id="toggle-step2">+ Paso 2 (opcional)</a></p>
+  <div id="step2" hidden>
+    <label>Motivo de consulta<textarea name="motivo"></textarea></label>
+    <label>Diagnóstico previo<textarea name="diagnostico"></textarea></label>
+    <label>Escolaridad y apoyos actuales<textarea name="escolaridad"></textarea></label>
+    <label>Objetivos prioritarios<textarea name="objetivos"></textarea></label>
+    <label>¿Cómo supiste de nosotros?<input name="referencia"></label>
+  </div>
+  <label><input type="checkbox" name="consent"> Acepto el tratamiento de datos personales (LFPDPPP) y el <a href="/contacto/">aviso</a>.</label>
+  <div class="form-actions">
+    <button class="btn cta" type="submit">Enviar</button>
+  </div>
+</form>
+
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div>
+      <strong>Contacto</strong><br>
+      <span>Email:</span> info@neuroabc.example<br>
+      <span>Tel:</span> +52 55 0000 0000 / +1 (702) 000-0000
+    </div>
+    <div>
+      <a class="btn cta" href="/solicitar-servicio/" onclick="trackLeadClick('footer', location.pathname)">Solicitar servicio</a>
+      <p class="disclaimer">Los planes y la inversión son 100% personalizados. Se definen tras una evaluación inicial para garantizar pertinencia clínica y resultados medibles.</p>
+      <p><a href="/contacto/">Aviso de privacidad</a></p>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/app.js"></script>
+</body>
+</html>
